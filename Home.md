@@ -1,8 +1,4 @@
-Welcome to the HeartsAndMinds wiki!
+- master_stable (https://github.com/V...e/master_stable) : only FIX and new released coming from master_daily (when branch are stable enough)
+- master_daily (https://github.com/V...ee/master_daily)  receiving pull request including new functionality.
 
-- https://community.bistudio.com/wiki/Arma_3_Remote_Execution
-- https://community.bistudio.com/wiki/Code_Optimisation
-
-- select : https://community.bistudio.com/wiki/select
-- selectRandom : https://community.bistudio.com/wiki/selectRandom
-- getDir : https://community.bistudio.com/wiki/getDir
+ 
