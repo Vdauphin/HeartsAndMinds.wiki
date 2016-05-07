@@ -3,4 +3,11 @@
 
 [Current development](https://github.com/Vdauphin/HeartsAndMinds/milestones)
 
+Change Hearts and Minds MAP : 
+- extract mission from the =BTC=co@30_Hearts_and_Minds.Altis.pbo with your favorite pbo software.
+- replace name folder =BTC=co@30_Hearts_and_Minds.Altis by =BTC=co@30_Hearts_and_Minds.Takistan (or what you want).
+- Edit the mission with Arma editor to place correctly the base.
+
+Enjoy !
+
  
