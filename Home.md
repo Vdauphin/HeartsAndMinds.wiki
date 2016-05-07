@@ -1,8 +1,3 @@
-- master_stable (https://github.com/V...e/master_stable) : only FIX and new released coming from master_daily (when branch are stable enough)
-- master_daily (https://github.com/V...ee/master_daily)  receiving pull request including new functionality.
-
-[Current development](https://github.com/Vdauphin/HeartsAndMinds/milestones)
-
 Change Hearts and Minds MAP : 
 - extract mission from the [=BTC=co@30_Hearts_and_Minds.Altis.pbo]() with your favorite pbo software.
 - replace name folder [=BTC=co@30_Hearts_and_Minds.Altis]() by [=BTC=co@30_Hearts_and_Minds.Takista]() (or what you want).
@@ -10,4 +5,10 @@ Change Hearts and Minds MAP :
 
 Enjoy !
 
+
+Developement :
+- master_stable (https://github.com/V...e/master_stable) : only FIX and new released coming from master_daily (when branch are stable enough)
+- master_daily (https://github.com/V...ee/master_daily)  receiving pull request including new functionality.
+
+[Current development](https://github.com/Vdauphin/HeartsAndMinds/milestones)
  
