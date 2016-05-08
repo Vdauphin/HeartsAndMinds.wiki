@@ -5,7 +5,7 @@
 - Edit the mission with Arma editor to place correctly the base.
 - repack the .pbo from the [=BTC=co@30_Hearts_and_Minds.Takistan](https://github.com/Vdauphin/HeartsAndMinds/releases) folder
 - Send your [=BTC=co@30_Hearts_and_Minds.Takistan.pbo](https://github.com/Vdauphin/HeartsAndMinds/releases) to your server
-Enjoy !
+- Enjoy !
 
 
 ## For developer :
@@ -15,6 +15,6 @@ Enjoy !
 [Current development](https://github.com/Vdauphin/HeartsAndMinds/milestones)
  
 ## For Hardcore gamer :
-Here is my personal H&M repo for VVV veni.vidi.vici server.
+Here is my personal H&M branch for VVV veni.vidi.vici server.
 - [=BTC= co@30 Hearts & Minds Altis](https://github.com/Vdauphin/HeartsAndMinds/archive/VVV-Altis.zip)
 - [=BTC= co@30 Hearts & Minds Takistan](https://github.com/Vdauphin/HeartsAndMinds/archive/VVV-Takistan.zip)
