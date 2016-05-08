@@ -14,3 +14,7 @@ Enjoy !
 
 [Current development](https://github.com/Vdauphin/HeartsAndMinds/milestones)
  
+## For Hardcore gamer :
+Here is my personal H&M repo for VVV veni.vidi.vici server.
+- [=BTC= co@30 Hearts & Minds Altis](https://github.com/Vdauphin/HeartsAndMinds/archive/VVV-Altis.zip)
+- [=BTC= co@30 Hearts & Minds Takistan](https://github.com/Vdauphin/HeartsAndMinds/archive/VVV-Takistan.zip)
