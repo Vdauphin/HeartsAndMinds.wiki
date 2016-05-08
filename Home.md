@@ -1,13 +1,14 @@
-Change MAP of Hearts and Minds :
+## Change MAP of Hearts and Minds :
 - extract mission from the zip file download here [=BTC=co@30_Hearts_and_Minds.Altis.pbo.zip](https://github.com/Vdauphin/HeartsAndMinds/releases)
 - extract the .pbo file with your favorite [pbo software](http://www.armaholic.com/page.php?id=16369).
 - replace folder name [=BTC=co@30_Hearts_and_Minds.Altis](https://github.com/Vdauphin/HeartsAndMinds/releases) by [=BTC=co@30_Hearts_and_Minds.Takistan](https://github.com/Vdauphin/HeartsAndMinds/releases) (or what you want).
 - Edit the mission with Arma editor to place correctly the base.
 - repack the .pbo from the [=BTC=co@30_Hearts_and_Minds.Takistan](https://github.com/Vdauphin/HeartsAndMinds/releases) folder
+- Send your [=BTC=co@30_Hearts_and_Minds.Takistan.pbo](https://github.com/Vdauphin/HeartsAndMinds/releases) to your server
 Enjoy !
 
 
-Developement :
+## For developer :
 - master_stable (https://github.com/V...e/master_stable) : only FIX and new released coming from master_daily (when branch are stable enough)
 - master_daily (https://github.com/V...ee/master_daily)  receiving pull request including new functionality.
 
