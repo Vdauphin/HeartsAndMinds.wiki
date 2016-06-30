@@ -7,6 +7,19 @@
 - Send your [=BTC=co@30_Hearts_and_Minds.Takistan.pbo](https://github.com/Vdauphin/HeartsAndMinds/releases) to your server
 - Enjoy !
 
+## Prevent ai from spawning near the base :
+
+@guiallustio implemented it by two way, the simpler ,for me, is explain here:
+- in arma editor create a marker next to your base name for exemple : YOUR_MARKER_AREA
+- open with your text editor file core/fnc/city/init.sqf , uncomment (remove `/*` and `*/` command) line 36:
+
+`/*
+//if you want a safe area
+if (_position distance getMarkerPos "YOUR_MARKER_AREA" < 500) exitWith {};
+*/`
+
+
+
 
 ## For developer/tester :
 - master_stable (https://github.com/Vdauphin/HeartsAndMinds/tree/master_stable) : only FIX and new released coming from master_daily (when branch are stable enough)
