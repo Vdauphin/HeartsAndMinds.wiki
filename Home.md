@@ -7,7 +7,7 @@
 - Send your [=BTC=co@30_Hearts_and_Minds.Takistan.pbo](https://github.com/Vdauphin/HeartsAndMinds/releases) to your server
 - Enjoy !
 
-## Prevent ai from spawning near the base :
+## Prevent AI from spawning near the base :
 
 @guiallustio implemented it by two way, the simpler ,for me, is explain here:
 - in arma editor create a marker next to your base name for exemple : YOUR_MARKER_AREA
