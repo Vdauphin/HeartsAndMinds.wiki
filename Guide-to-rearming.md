@@ -1,5 +1,3 @@
-## Guide to rearming :
-
 Admin need actually to add the ACE3 rearm module in editor (mission.sqm). This only works if rearming is setting on entire magazine or amount based on caliber (not for entire vehicle setting).
 
 Here is your vehicle with low ammo : 
