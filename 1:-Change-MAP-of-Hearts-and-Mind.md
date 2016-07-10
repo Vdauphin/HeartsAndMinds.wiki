@@ -1,4 +1,3 @@
-## Change MAP of Hearts and Minds :
 - extract mission from the zip file download here [=BTC=co@30_Hearts_and_Minds.Altis.pbo.zip](https://github.com/Vdauphin/HeartsAndMinds/releases)
 - extract the .pbo file with your favorite [pbo software](http://www.armaholic.com/page.php?id=16369).
 - replace folder name [=BTC=co@30_Hearts_and_Minds.Altis](https://github.com/Vdauphin/HeartsAndMinds/releases) by [=BTC=co@30_Hearts_and_Minds.Takistan](https://github.com/Vdauphin/HeartsAndMinds/releases) (or .Stratis etc).
