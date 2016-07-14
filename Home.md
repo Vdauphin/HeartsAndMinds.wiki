@@ -7,6 +7,6 @@
 
 ### 4: [Add new vehicle/boat respawns] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-new-vehicle-boat-respawns)
 
-### 5: [For developer and tester] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-For-developer-and-tester)
+### 5: [For developer and tester] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-For-developer-and-tester)
 
-### 6: [For Hardcore gamer] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-For-Hardcore-gamer)
+### 6: [For Hardcore gamer] (https://github.com/Vdauphin/HeartsAndMinds/wiki/6:-For-Hardcore-gamer)
