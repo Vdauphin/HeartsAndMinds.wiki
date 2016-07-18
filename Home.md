@@ -5,7 +5,7 @@
 
 ### 3: [Guide to rearming] (https://github.com/Vdauphin/HeartsAndMinds/wiki/3:-Guide-to-rearming)
 
-### 4: [Add new vehicle/boat respawns] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-new-vehicle-boat-respawns)
+### 4: [Add new vehicle or boat respawns] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-new-vehicle-boat-respawns)
 
 ### 5: [For developer and tester] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-For-developer-and-tester)
 
