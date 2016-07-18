@@ -7,6 +7,8 @@
 
 ### 4: [Add new vehicle or boat respawns] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-new-vehicle-boat-respawns)
 
-### 5: [For developer and tester] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-For-developer-and-tester)
+### 5: [Remove RHS US dependency] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-Remove-RHS-US-dependency)
 
-### 6: [For Hardcore gamer] (https://github.com/Vdauphin/HeartsAndMinds/wiki/6:-For-Hardcore-gamer)
+### 6: [For developer and tester] (https://github.com/Vdauphin/HeartsAndMinds/wiki/6:-For-developer-and-tester)
+
+### 7: [For Hardcore gamer] (https://github.com/Vdauphin/HeartsAndMinds/wiki/7:-For-Hardcore-gamer)
