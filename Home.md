@@ -1,6 +1,6 @@
 # Welcome H&M Player
 
-### 1: [Change MAP of Hearts and Mind] (https://github.com/Vdauphin/HeartsAndMinds/wiki/1:-Change-MAP-of-Hearts-and-Mind)
+### 1: [Change MAP of H&M] (https://github.com/Vdauphin/HeartsAndMinds/wiki/1:-Change-MAP-of-Hearts-and-Minds)
 
 ### 2: [Prevent AI from spawning near the base] (https://github.com/Vdauphin/HeartsAndMinds/wiki/2:-Prevent-AI-from-spawning-near-the-base)
 
