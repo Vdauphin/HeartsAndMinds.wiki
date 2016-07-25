@@ -2,7 +2,7 @@ You can change all setting and tweak all parameters in [core/def/mission.sqf] (h
 
 You can found :
 
-- Vehicle present at base (btc_veh et btc_helo).
+- Vehicle's player  array (btc_veh et btc_helo).
 - Civil and enemy class name.
 - Logistic class name.
 - Maximum civil and enemy traffic.
