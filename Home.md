@@ -10,7 +10,7 @@
 
 ### 5: [Remove RHS US dependency] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-Remove-RHS-US-dependency)
 
-### 6: [H&M setting and tweak] (https://github.com/Vdauphin/HeartsAndMinds/wiki/6:-H&M-setting-and-tweak)
+### 6: [All H&M setting and tweak] (https://github.com/Vdauphin/HeartsAndMinds/wiki/6:-All-H&M-setting-and-tweak)
 
 ### 7: [For developer and tester] (https://github.com/Vdauphin/HeartsAndMinds/wiki/7:-For-developer-and-tester)
 
