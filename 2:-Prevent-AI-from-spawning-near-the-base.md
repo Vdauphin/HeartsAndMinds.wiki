@@ -1,4 +1,5 @@
 @guiallustio implemented it by two way, the simpler, for me, is explain here:
+- in arma editor create your base
 - in arma editor create a marker next to your base name for exemple : YOUR_MARKER_AREA
 - open with your text editor file core/fnc/city/init.sqf , uncomment (remove `/*` and `*/` command) line 36:
 
