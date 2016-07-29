@@ -6,7 +6,7 @@
 
 ### 3: [Guide to rearming] (https://github.com/Vdauphin/HeartsAndMinds/wiki/3:-Guide-to-rearming)
 
-### 4: [Add new vehicle or boat respawns] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-new-vehicle-or-boat-respawns)
+### 4: [Add respawn to vehicle or boat] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-respawn-to-vehicle-or-boat)
 
 ### 5: [Remove RHS US dependency] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-Remove-RHS-US-dependency)
 
