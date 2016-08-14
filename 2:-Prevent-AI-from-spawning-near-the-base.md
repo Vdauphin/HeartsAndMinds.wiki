@@ -7,3 +7,5 @@
     if you want a safe area
     if (_position distance getMarkerPos "YOUR_MARKER_AREA" < 500) exitWith {};
     */`
+
+Note : you can tweak radius of desactivation by changing `500` meters by more or less.
