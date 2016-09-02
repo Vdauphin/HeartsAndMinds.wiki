@@ -14,4 +14,10 @@
 
 ### 7: [For developer and tester] (https://github.com/Vdauphin/HeartsAndMinds/wiki/7:-For-developer-and-tester)
 
-### 8: [For Hardcore gamer] (https://github.com/Vdauphin/HeartsAndMinds/wiki/8:-For-Hardcore-gamer)
+### 8: [Civilian spawn] (https://github.com/Vdauphin/HeartsAndMinds/wiki/8:-Tweak-civilian-spawn-in-town)
+
+
+### 9: [For Hardcore gamer] (https://github.com/Vdauphin/HeartsAndMinds/wiki/9:-For-Hardcore-gamer)
+
+
+
