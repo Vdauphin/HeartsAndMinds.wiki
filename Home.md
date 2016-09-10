@@ -10,7 +10,7 @@ Introduction : this mission is build for dedicate server only.
 
 ### 4: [Add respawn to vehicle or boat] (https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-respawn-to-vehicle-or-boat)
 
-### 5: [Remove RHS US dependency] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-Remove-RHS-US-dependency)
+### 5: [Mods dependency] (https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-Remove-RHS-US-dependency)
 
 ### 6: [All H&M setting and tweak] (https://github.com/Vdauphin/HeartsAndMinds/wiki/6:-All-H&M-setting-and-tweak)
 
