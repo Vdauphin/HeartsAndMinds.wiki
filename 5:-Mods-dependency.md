@@ -1,12 +1,12 @@
 
-# 1: Remove RHS US dependency
+#### 1: Remove RHS US dependency
 
 You can remove RHS US mod dependency by : 
 - Open the mission in the editor (mission.sqm)
 - Change all RHS vehicle by Vanilla.
 - Save.
 
-# 2: ACE 3 dependency
+#### 2: ACE3 dependency
 
 You can't remove ACE 3 mod dependency because H&M mission has a deep ACE3 implementation. 
 ACE3 gives a nice framework for all interaction (talk to civil and enemy), logistic system, rearm system and more complex side mission.
