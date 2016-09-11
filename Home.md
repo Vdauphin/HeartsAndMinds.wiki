@@ -22,4 +22,7 @@ Introduction : this mission is build for dedicate server only.
 ### 9: [For Hardcore gamer] (https://github.com/Vdauphin/HeartsAndMinds/wiki/9:-For-Hardcore-gamer)
 
 
+### 10: [Video gameplay] (https://github.com/Vdauphin/HeartsAndMinds/wiki/10:-Video-gameplay)
+
+
 
