@@ -1,7 +1,7 @@
 ### Here you can find some Hearts and Minds video gameplay : 
 
 
-## [![Alt text for your video](http://img.youtube.com/vi/fkaRa0svJ24/0.jpg)](https://youtu.be/fkaRa0svJ24)
+## [![Alt text for your video](http://img.youtube.com/vi/fkaRa0svJ24/0.jpg)](https://youtu.be/fkaRa0svJ24?t=1556)
 
 ## [![Alt text for your video](http://img.youtube.com/vi/Rq53n7RbILo/0.jpg)](https://www.youtube.com/watch?v=Rq53n7RbILo)
 
