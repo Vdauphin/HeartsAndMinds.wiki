@@ -1,9 +1,5 @@
 This only works if rearming is setting on entire magazine or amount based on caliber in mission parameter (not for entire vehicle setting).
 
-###  Video:
-# [![Alt text for your video](http://img.youtube.com/vi/-OQbjZhmxOQ/0.jpg)](https://www.youtube.com/watch?v=-OQbjZhmxOQ)
-
-###  Wrote:
 Here is your vehicle with low ammo : 
 ![107410_20160709102349_1](https://cloud.githubusercontent.com/assets/14364400/16706929/48a6c0e0-45bf-11e6-83b6-1dc709d50c20.png)
 
