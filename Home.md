@@ -1,6 +1,6 @@
 # Welcome H&M Player
 
-Introduction : this mission is build for dedicate server only.
+Introduction : this mission is build for dedicate server only. Here is the [InGame Documentation](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/doc.sqf).
 
 ### 1: [Change MAP of H&M] (https://github.com/Vdauphin/HeartsAndMinds/wiki/1:-Change-MAP-of-Hearts-and-Minds)
 
