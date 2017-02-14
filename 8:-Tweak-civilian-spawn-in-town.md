@@ -9,6 +9,6 @@ Note : if the factor is too high you can have performance issue.
 
 # Civilian traffic :
 
-Here you can tweak the max number of vehicle : https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L203
+Here you can tweak the max number of vehicle : https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L202
 
-Here you can tweak probability of spawn of vehicle : https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/fnc/city/activate.sqf#L173
+Here you can tweak probability of spawn of vehicle : https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/fnc/city/activate.sqf#L175
