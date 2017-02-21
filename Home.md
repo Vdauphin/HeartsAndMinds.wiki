@@ -2,6 +2,8 @@
 
 Introduction : this mission is build for dedicate server only. Here is the [InGame Documentation](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/doc.sqf).
 
+Servers list : https://arma3.swec.se/server/list?mquery=hearts+and+minds
+
 ### 1: [Change MAP of H&M] (https://github.com/Vdauphin/HeartsAndMinds/wiki/1:-Change-MAP-of-Hearts-and-Minds)
 
 ### 2: [Prevent AI from spawning near the base] (https://github.com/Vdauphin/HeartsAndMinds/wiki/2:-Prevent-AI-from-spawning-near-the-base)
