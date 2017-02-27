@@ -9,3 +9,6 @@ Versioning :
 - Hotfix : 1.15.X  (1.15.1, 1.15.2 etc ...)
 - Release : 1.X (1.15, 1.16 etc...)
 
+Do not hesitate to Review changes!!! Thanks I advence!
+
+
