@@ -21,7 +21,7 @@ Servers list : [arma3.swec.se](https://arma3.swec.se/server/list?mquery=hearts+a
 ### 8: [Civilian spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/8:-Tweak-civilian-spawn-in-town)
 
 
-### 9: [For Hardcore gamer](https://github.com/Vdauphin/HeartsAndMinds/wiki/9:-For-Hardcore-gamer)
+### 9: [Enemy spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/9:-Enemy-spawn)
 
 
 ### 10: [Video gameplay](https://github.com/Vdauphin/HeartsAndMinds/wiki/10:-Video-gameplay)
