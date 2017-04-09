@@ -4,7 +4,7 @@
 You can remove RHS US mod dependency by : 
 - Open the mission in the editor (mission.sqm)
 - **Replace** all RHS vehicle by Vanilla (**Not delete**!, each vehicle as a name (like `btc_veh_3`) and is used by the H&M for logistic system).
-- All the vehicles have RHS weapons and ammo. If you want to remove the RHS dependency, make sure to check the [vehicle contents](https://forums.bistudio.com/topic/165948-btc-hearts-and-minds/?p=3094122) also. 
+- All the vehicles have RHS weapons and ammo in cargo. If you want to remove the RHS dependency, make sure to check the [vehicle contents](https://forums.bistudio.com/topic/165948-btc-hearts-and-minds/?p=3094122) also. 
 - Save.
 
 #### 2: ACE3 dependency
