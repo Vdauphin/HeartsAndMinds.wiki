@@ -10,7 +10,7 @@
 
 ## [![Alt text for your video](http://img.youtube.com/vi/Xc6CWKEsq00/0.jpg)](https://www.youtube.com/watch?v=Xc6CWKEsq00)
 
-## [![Alt text for your video](http://img.youtube.com/vi/oxeJb8_zM1Y/0.jpg)](https://www.youtube.com/watch?v=oxeJb8_zM1Y)
+## [![Alt text for your video](http://img.youtube.com/vi/oxeJb8_zM1Y/0.jpg)](https://youtu.be/oxeJb8_zM1Y?t=712)
 
 ## [![Alt text for your video](http://img.youtube.com/vi/Nmmo3FOvt3Q/0.jpg)](https://youtu.be/Nmmo3FOvt3Q)
 
