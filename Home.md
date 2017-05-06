@@ -10,7 +10,7 @@ Servers list : [arma3.swec.se](https://arma3.swec.se/server/list?mquery=hearts+a
 
 ### 3: [Guide to rearming](https://github.com/Vdauphin/HeartsAndMinds/wiki/3:-Guide-to-rearming)
 
-### 4: [Add vehicle or boat to H&M system](https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-vehicle-or-boat-to-H&M-system)
+### 4: [Add new vehicle or boat to H&M system](https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-vehicle-or-boat-to-H&M-system)
 
 ### 5: [Mods dependency](https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-Mods-dependency)
 
