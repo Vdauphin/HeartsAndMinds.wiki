@@ -7,6 +7,7 @@ You can add new vehicle in the mision.sqm :
 - Open the mission in the editor (mission.sqm).
 - Add vehicles.
 - Give a unique name like: `btc_veh_16`,`btc_veh_17` ...).
+- Add in the init field : `this setVariable ["btc_dont_delete",true]`
 - Save.
 - Open the [/core/def/mission.sqf#L152](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L152)
 - Add names you gave to your vehicles.
@@ -19,6 +20,7 @@ A garage is available for admin only. Activate the garage through mission parame
 
 You can add a new vehicle/boat to respawn system by : 
 - in the editor, name it like **btc_helo_2** 
+- Add in the init field : `this setVariable ["btc_dont_delete",true]`
 - in the [core/def/mission.sqf](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L153) file line 141, add **btc_helo_2** to the list of btc_helo.
 
     like : btc_helo = [btc_helo_1,**btc_helo_2**];
