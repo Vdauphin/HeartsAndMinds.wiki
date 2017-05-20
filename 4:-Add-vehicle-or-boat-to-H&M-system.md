@@ -1,7 +1,7 @@
 This explain how to add a new vehicle to the H&M system (cargo, reputation, data base (save vehicle status, cargo ammo and objects loaded)...).
 
 ### 1: Add new vehicle to H&M
-If the vehicle is destroyed, a wreck will be left. You will need to tow or lift it to the logistic point to fully repair it.
+If the vehicle is destroyed, a wreck will be left. You will need to tow or lift it to the logistic point for a fully repair.
 #### 1: By mission editing:
 You can add new vehicle in the mision.sqm : 
 - Open the mission in the editor (mission.sqm).
