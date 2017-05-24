@@ -1,7 +1,7 @@
 You can follow the H&M development here : [Current development](https://github.com/Vdauphin/HeartsAndMinds/milestones)
 
 ### Issue/Review:
-Do not hesitate to Review changes and add a link ([gist](https://gist.github.com) or [pastebin](http://pastebin.com)) to the client and/or server RPT file. An instruction to find your RPT files can be found [here](https://community.bistudio.com/wiki/Crash_Files#Arma_3).
+Do not hesitate to [Review changes](https://www.youtube.com/watch?v=HW0RPaJqm4g) and add a link ([gist](https://gist.github.com) or [pastebin](http://pastebin.com)) to the client and/or server RPT file. An instruction to find your RPT files can be found [here](https://community.bistudio.com/wiki/Crash_Files#Arma_3).
 
 ### Branchs:
 
