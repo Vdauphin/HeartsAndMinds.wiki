@@ -13,4 +13,4 @@ You can check city type by launching the H&M in debug mode in mission parameter 
 
 Here you can tweak the max number of vehicle : [core/def/mission.sqf L113](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L113)
 
-Here you can tweak probability of spawn of vehicle : [core/fnc/city/activate.sqf#L162-L166](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/fnc/city/activate.sqf L162-L166)
+Here you can tweak probability of spawn of vehicle : [core/fnc/city/activate.sqf#L162-L166](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/fnc/city/activate.sqf#L162-L166)
