@@ -11,4 +11,4 @@
     * [Guide to rearming](https://github.com/Vdauphin/HeartsAndMinds/wiki/Guide-to-rearming)
     * [InGame Documentation](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/doc.sqf)
 * [For developer and tester](https://github.com/Vdauphin/HeartsAndMinds/wiki/For-developer-and-tester)
-* [Video gameplay](https://github.com/Vdauphin/HeartsAndMinds/wiki/10:-Video-gameplay)
+* [Video gameplay](https://github.com/Vdauphin/HeartsAndMinds/wiki/Video-gameplay)
