@@ -4,24 +4,24 @@ Introduction : this mission is built for dedicated server only. Here is the [InG
 
 Servers list : [arma3.swec.se](https://arma3.swec.se/server/list?mquery=hearts+and+minds)
 
-### 1: [Change MAP of H&M](https://github.com/Vdauphin/HeartsAndMinds/wiki/1:-Change-MAP-of-Hearts-and-Minds)
+### 1: [Change MAP of H&M](https://github.com/Vdauphin/HeartsAndMinds/wiki/Change-MAP-of-Hearts-and-Minds)
 
-### 2: [Prevent AI from spawning near the base](https://github.com/Vdauphin/HeartsAndMinds/wiki/2:-Prevent-AI-from-spawning-near-the-base)
+### 2: [Prevent AI from spawning near the base](https://github.com/Vdauphin/HeartsAndMinds/wiki/Prevent-AI-from-spawning-near-the-base)
 
-### 3: [Guide to rearming](https://github.com/Vdauphin/HeartsAndMinds/wiki/3:-Guide-to-rearming)
+### 3: [Guide to rearming](https://github.com/Vdauphin/HeartsAndMinds/wiki/Guide-to-rearming)
 
-### 4: [Add new vehicle or boat to H&M system](https://github.com/Vdauphin/HeartsAndMinds/wiki/4:-Add-vehicle-or-boat-to-H&M-system)
+### 4: [Add new vehicle or boat to H&M system](https://github.com/Vdauphin/HeartsAndMinds/wiki/Add-vehicle-or-boat-to-H&M-system)
 
-### 5: [Mods dependency](https://github.com/Vdauphin/HeartsAndMinds/wiki/5:-Mods-dependency)
+### 5: [Mods dependency](https://github.com/Vdauphin/HeartsAndMinds/wiki/Mods-dependency)
 
-### 6: [All H&M setting and tweak](https://github.com/Vdauphin/HeartsAndMinds/wiki/6:-All-H&M-setting-and-tweak)
+### 6: [All H&M setting and tweak](https://github.com/Vdauphin/HeartsAndMinds/wiki/All-H&M-setting-and-tweak)
 
-### 7: [For developer and tester](https://github.com/Vdauphin/HeartsAndMinds/wiki/7:-For-developer-and-tester)
+### 7: [For developer and tester](https://github.com/Vdauphin/HeartsAndMinds/wiki/For-developer-and-tester)
 
-### 8: [Civilian spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/8:-Tweak-civilian-spawn-in-town)
+### 8: [Civilian spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/Tweak-civilian-spawn-in-town)
 
 
-### 9: [Enemy spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/9:-Enemy-spawn)
+### 9: [Enemy spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/Enemy-spawn)
 
 
 ### 10: [Video gameplay](https://github.com/Vdauphin/HeartsAndMinds/wiki/10:-Video-gameplay)
