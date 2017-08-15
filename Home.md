@@ -16,6 +16,6 @@ Servers list : [arma3.swec.se](https://arma3.swec.se/server/list?mquery=hearts+a
 	* ### [Mods dependency](https://github.com/Vdauphin/HeartsAndMinds/wiki/Mods-dependency)
 * ## Mission gameplay documentation
 	* ### [Guide to rearming](https://github.com/Vdauphin/HeartsAndMinds/wiki/Guide-to-rearming)
-	* ### [InGame Documentation](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/doc.sqf)
+	* ### [InGame Documentation](https://github.com/Vdauphin/HeartsAndMinds/wiki/InGame-documentation)
 * ## [For developer and tester](https://github.com/Vdauphin/HeartsAndMinds/wiki/For-developer-and-tester)
 * ## [Video gameplay](https://github.com/Vdauphin/HeartsAndMinds/wiki/Video-gameplay)
