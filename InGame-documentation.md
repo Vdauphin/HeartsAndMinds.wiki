@@ -2,24 +2,22 @@
 
 ## Headless & Data base
 This mission automatically use one Headless client when available.
+
 This mission has a data base system. Enemy units, towns, hideouts, cache, objects created by players or Zeus, vehicles, players markers (not lines) on global channel are saved. All admin can save mission progress at any time with his self interaction key.
 
 
 ## Wounds
-Use the interaction menu to treat your wounds.
-Keep in mind that all the actions will be available, even if you do not need them. It is always recommended examine first.
+Use the interaction menu to treat your wounds. Keep in mind that all the actions will be available, even if you do not need them. It is always recommended examine first.
 
 
 ## Deafness
-Use the earplugs to protect your ears and avoid combat deafness.
-You can put them on with your self interaction key.
+Use the earplugs to protect your ears and avoid combat deafness. You can put them on with your self interaction key.
 
 
 ## Vehicles
-Respawn:
- When a vehicle is destroyed it will not respawn in base, you need to tow or lift it back to base and repair it near the logistic point (Interact with the red box). Helicopter wreck can only be lifted.
-The Chinook is the only exception, it will respawn after 30 seconds.
-Rearm:
+### Respawn:
+ When a vehicle is destroyed it will not respawn in base, you need to tow or lift it back to base and repair it near the logistic point (Interact with the red box). Helicopter wreck can only be lifted. The Chinook is the only exception, it will respawn after 30 seconds.
+### Rearm:
 You can also rearm them by spawning the corresponding caliber at logistic point (Interact with the red box, select the vehicle type and caliber). Carry the ammo created and interact with the vehicle to rearm. This only works if rearming is setting on entire magazine or amount based on caliber (not for entire vehicle setting).
 
 
@@ -30,7 +28,6 @@ If you don't want to complete a task, you can always abort it with the self inte
 
 
 ## FOB
-FOB:
  In this mission a FOB is a forward spawn point, to create a FOB approach the red box at the logistic point and require a blue container.
 - Deploy:
 Move it where you want to deploy a new FOB and interact with it to set it up. Keep in mind that you can not deploy a FOB close to the main base (2.500m) and the terrain needs to be flat.
@@ -50,7 +47,7 @@ At the logistic point you can require new objects (like ammo, fortifications, su
 
 
 ## Logistic
-Cargo System:
+### Cargo System:
 - Load: You can load objects inside vehicles. Approach the object you want to load and interact with it.
 Select 'LOAD IN' option.
 After that interact with the vehicle and select 'LOAD object selected' option.
@@ -60,12 +57,12 @@ Select the option 'CHECK CARGO', then choose the object you want to unload from 
 If you are inside a chopper the object will be paradropped with a chute. If your height is too low, the object will crash down.
 Every vehicle has a 'CARGO CAPACITY' (CC in game), and every object has a 'REQUIRED CAPACITY' value (RC in game.)
 You can check those values in game with 'LOAD IN' and 'CHECK CARGO' options.
-Towing system:
+### Towing system:
 To tow a vehicle interact with it and select the option 'HOOK'.After that place the tow vehicle in front of it and select 'TOW' in the interaction menu.
 If the two vehicles are too far away or the vehicle can't tow that load (Car can't tow truck or tank), the option will be disabled.
 To unhook interact with one of the two vehicles and select the option 'UNHOOK'.
 
-Place option:
+### Place option:
 With this option you can move heavy objects to build small outpost or base.
 When you select the option an hint will show all the keys required to move the object.
 
@@ -75,7 +72,6 @@ The hideouts are the place where the Oplitas organize their movement.
 They send reinforcement from here and can attack the closest city.
 If you notice a lot of activity in an area, probably there is an hideout closeby.
 If you want to defeat the Oplitas you need to destroy all their hideouts.
-Here an example of an hideout:
 To destroy an hideout just place a satchel near the ammo box close to the flag and blow it off!
 
 
@@ -90,25 +86,27 @@ Intel can be retrieved in two ways:
 - Searching dead bodies
 - Interrogate prisoner
 - Talking to civilians
+
 Keep in mind that only the interpreter can talk to civilians and they can lie if your reputation level is low.
 When you find an intel from a dead body or interrogate a prisoner, a marker will appear in the map. Remember, prisoner have a random number of intel more or less interesting.
+
 There are two types of marker:
 - Red question mark : ammo cache intel
 - Red esclamation mark : hideout intel
+
 When you destroy an hideout or an ammo cache, all the markers related to it will be deleted.
 
 
 ## Reputation
-Reputation can be ask to civilian
-Bad actions cause bad effetcs.
+Reputation can be ask to civilian. Bad actions cause bad effetcs.
+
 Helping the local population, fighting the Oplitas, disarming IED will rise your reputation; killing civilians, mutilate alive/dead civilian, firing near civilians for no reason, damaging/destroying buildings, losing vehicles, respawns will decrease your repution. At the beginning you have a very low reputation level, so civilians won't help you revealing important information about Oplitas, they will likely lie instead.
+
 Abort a side mission does not affect reputation.
 
 
 ## Orders
-Any player can give orders to civilians.
-Open your self interaction menu and select 'ORDERS'.
-Your options are:
+Any player can give orders to civilians. Open your self interaction menu and select 'ORDERS'. Your options are:
 - STOP
 - GET DOWN
 - GO AWAY
