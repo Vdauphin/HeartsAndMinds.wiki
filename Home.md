@@ -5,6 +5,9 @@ This mission is built for dedicated server only. You will found here some basic 
 
 Servers list : [arma3.swec.se](https://arma3.swec.se/server/list?mquery=hearts+and+minds)
 
+* ## Mission gameplay documentation
+	* ### [Guide to rearming](https://github.com/Vdauphin/HeartsAndMinds/wiki/Guide-to-rearming)
+	* ### [InGame Documentation](https://github.com/Vdauphin/HeartsAndMinds/wiki/InGame-documentation)
 * ## Mission editing
 	* ### [Change MAP of H&M](https://github.com/Vdauphin/HeartsAndMinds/wiki/Change-MAP-of-Hearts-and-Minds)
 	* ### [Prevent AI from spawning near the base](https://github.com/Vdauphin/HeartsAndMinds/wiki/Prevent-AI-from-spawning-near-the-base)
@@ -14,8 +17,5 @@ Servers list : [arma3.swec.se](https://arma3.swec.se/server/list?mquery=hearts+a
 		* #### [Enemy spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/Enemy-spawn)
 	* ### [All H&M setting and tweak](https://github.com/Vdauphin/HeartsAndMinds/wiki/All-H&M-setting-and-tweak)
 	* ### [Mods dependency](https://github.com/Vdauphin/HeartsAndMinds/wiki/Mods-dependency)
-* ## Mission gameplay documentation
-	* ### [Guide to rearming](https://github.com/Vdauphin/HeartsAndMinds/wiki/Guide-to-rearming)
-	* ### [InGame Documentation](https://github.com/Vdauphin/HeartsAndMinds/wiki/InGame-documentation)
 * ## [For developer and tester](https://github.com/Vdauphin/HeartsAndMinds/wiki/For-developer-and-tester)
 * ## [Video gameplay](https://github.com/Vdauphin/HeartsAndMinds/wiki/Video-gameplay)
