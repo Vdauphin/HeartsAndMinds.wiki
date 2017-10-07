@@ -1,10 +1,10 @@
-### Here you can find some _Hearts and Minds_ video gameplay : 
+### Here you can find some _Hearts and Minds_ video gameplay :
 
 ## [![Alt text for your video](http://img.youtube.com/vi/FPnpk7J5nUg/0.jpg)](https://www.youtube.com/watch?v=FPnpk7J5nUg)
 
 ## [![Alt text for your video](http://img.youtube.com/vi/OEryfSE4wJ8/0.jpg)](https://www.youtube.com/watch?v=OEryfSE4wJ8&index=7&list=PLCO73-XpzlLQ3Y6qi0Zjoc8i6WHDBqVZs)
 
-## [![Alt text for your video](http://img.youtube.com/vi/LQ0TwHY5l6g/0.jpg)](https://www.youtube.com/watch?v=LQ0TwHY5l6g)
+## [![Alt text for your video](http://img.youtube.com/vi/ZaWCaqmEYkA/0.jpg)](https://www.youtube.com/watch?v=ZaWCaqmEYkA)
 
 ## [![Alt text for your video](http://img.youtube.com/vi/G_IxEwdMPN4/0.jpg)](https://www.youtube.com/watch?v=G_IxEwdMPN4)
 
