@@ -1,6 +1,6 @@
 # Add new faction :
 
-You have two way to ad new faction. First one need to know all class name of the desired faction. The second way get automatically class name for you.
+You have two way to add new factions. First one need to know all class name of the desired faction. The second way get automatically class name for you.
 
 ## First way
 - Get all class name of your faction.
