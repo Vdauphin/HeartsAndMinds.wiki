@@ -1,0 +1,19 @@
+# Add new faction :
+
+You have two way to ad new faction. First one need to know all class name of the desired faction. The second way get automatically class name for you.
+
+## First way
+- Get all class name of your faction.
+- Replace `_allclasse select` by the corresponding array of faction name  in [/core/def/mission.sqf#L495-L504](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L495-L504).
+
+## Second way
+- Lauch your game with all factions mods you want to have in the H&M and lauch the H&M mission.
+- Execute locally in [debug console](https://community.bistudio.com/wiki/Mission_Editor:_Debug_Console_(Arma_3)) : `copyToClipboard str (["EN"] call btc_fnc_get_class);`.
+- Open a text editor and paste the result.
+- You have an array of 4 array: [author name, text entry in mission parameter, faction name array, corresponding number for each faction].
+- text entry in mission parameter (second array): copy and paste it in [/core/def/param.hpp#L41](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/param.hpp#L41).
+- corresponding number for each faction (fourth array): copy and paste it in [/core/def/param.hpp#L40](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/param.hpp#L40).
+- faction name array (third array): copy and paste it in [/core/def/mission.sqf#L491](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L491).
+- Done.
+
+Note: you can unwanted class name see [/core/def/mission.sqf#L506-L536](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L506-L536).

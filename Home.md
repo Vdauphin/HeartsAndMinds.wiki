@@ -15,6 +15,7 @@ Servers list : [arma3.swec.se](https://arma3.swec.se/server/list?mquery=hearts+a
 	* ### AI Spawn
 		* #### [Civilian spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/Tweak-civilian-spawn-in-town)
 		* #### [Enemy spawn](https://github.com/Vdauphin/HeartsAndMinds/wiki/Enemy-spawn)
+		* #### [Add factions](https://github.com/Vdauphin/HeartsAndMinds/wiki/more_faction)
 	* ### [All H&M setting and tweak](https://github.com/Vdauphin/HeartsAndMinds/wiki/All-H&M-setting-and-tweak)
 	* ### [Mods dependency](https://github.com/Vdauphin/HeartsAndMinds/wiki/Mods-dependency)
 * ## [For developer and tester](https://github.com/Vdauphin/HeartsAndMinds/wiki/For-developer-and-tester)
