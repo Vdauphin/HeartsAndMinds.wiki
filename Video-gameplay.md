@@ -13,12 +13,7 @@
 
 ## [![Alt text for your video](http://img.youtube.com/vi/vwbeYlypzd8/0.jpg)](https://www.youtube.com/watch?v=vwbeYlypzd8)
 
-
-## [![Alt text for your video](http://img.youtube.com/vi/oxeJb8_zM1Y/0.jpg)](https://youtu.be/oxeJb8_zM1Y?t=712)
-
 ## [![Alt text for your video](http://img.youtube.com/vi/Nmmo3FOvt3Q/0.jpg)](https://youtu.be/Nmmo3FOvt3Q)
-
-## [![Alt text for your video](http://img.youtube.com/vi/WXkufqGZCAA/0.jpg)](https://www.youtube.com/watch?v=WXkufqGZCAA)
 
 ## [![Alt text for your video](http://img.youtube.com/vi/fxyx3FgMsUE/0.jpg)](https://www.youtube.com/watch?v=fxyx3FgMsUE)
 
