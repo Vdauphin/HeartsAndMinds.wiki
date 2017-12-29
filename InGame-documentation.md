@@ -1,9 +1,9 @@
 # InGame Documentation
 
-## Headless & Data base
+## Headless & Database
 This mission automatically uses one Headless client when available.
 
-This mission has a data base system. Enemy units, towns, hideouts, cache, objects created by players or Zeus, vehicles, players markers (not lines) on global channel are saved. All admin can save mission progress at any time with his self interaction key.
+This mission has a database system. Enemy units, towns, hideouts, cache, objects created by players or Zeus, vehicles, players markers (not lines) on global channel are saved. All admin can save mission progress at any time with his self interaction key.
 
 
 ## Wounds
@@ -22,7 +22,7 @@ You can also rearm them by spawning the corresponding caliber at logistic point 
 
 
 ## Side Mission
-Side missions are really usefull to rise your reputation level.
+Side missions are really useful to raise your reputation level.
 A side mission can be requested by the officer with his self interaction menu.
 If you don't want to complete a task, you can always abort it with the self interaction menu.
 
@@ -76,7 +76,7 @@ To destroy an hideout just place a satchel near the ammo box, it's close to the 
 
 
 ## IED
-Any object could be an IED, approach it carefully (DO NOT rotate while your are walking: prefer walk, stop, rotate, walk again etc). Turn On your mine detector (VMH3 or VMMH3) and search for a charge in a circle of 2 meter around.
+Any object could be an IED, approach it carefully (DO NOT rotate while you are walking: prefer walk, stop, rotate, walk again etc). Turn On your mine detector (VMH3 or VMMH3) and search for a charge in a circle of 2 meter around.
 If you are an engineer and have a defusal kit, you can disarm it.
 You can also blow them off with high caliber and explosive satchels.
 
@@ -92,13 +92,13 @@ When you find an intel from a dead body or interrogate a prisoner, a marker will
 
 There are two types of marker:
 - Red question mark : ammo cache intel
-- Red esclamation mark : hideout intel
+- Red exclamation mark : hideout intel
 
 When you destroy an hideout or an ammo cache, all the markers related to it will be deleted.
 
 
 ## Reputation
-Reputation can be ask to civilian. Bad actions cause bad effetcs.
+Reputation can be ask to civilian. Bad actions cause bad effects.
 
 Helping the local population, fighting the Oplitas, disarming IED will rise your reputation; killing civilians, mutilate alive/dead civilian, firing near civilians for no reason, damaging/destroying buildings, losing vehicles, respawns will decrease your repution. At the beginning you have a very low reputation level, so civilians won't help you revealing important information about Oplitas, they will likely lie instead.
 
