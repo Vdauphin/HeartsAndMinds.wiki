@@ -1,7 +1,7 @@
 # InGame Documentation
 
 ## Headless & Data base
-This mission automatically use one Headless client when available.
+This mission automatically uses one Headless client when available.
 
 This mission has a data base system. Enemy units, towns, hideouts, cache, objects created by players or Zeus, vehicles, players markers (not lines) on global channel are saved. All admin can save mission progress at any time with his self interaction key.
 
@@ -11,12 +11,12 @@ Use the interaction menu to treat your wounds. Keep in mind that all the actions
 
 
 ## Deafness
-Use the earplugs to protect your ears and avoid combat deafness. You can put them on with your self interaction key.
+Use the earplugs to protect your ears to avoid combat deafness. You can put them on with your self interaction key.
 
 
 ## Vehicles
 ### Respawn:
- When a vehicle is destroyed it will not respawn in base, you need to tow or lift it back to base and repair it near the logistic point (Interact with the red box). Helicopter wreck can only be lifted. The Chinook is the only exception, it will respawn after 30 seconds.
+ When a vehicle is destroyed it will not respawn in base, you need to tow or lift it back to base and repair it near the logistic point (Interact with the red box). Helicopter wrecks can only be lifted. The Chinook is the only exception, it will respawn after 30 seconds.
 ### Rearm:
 You can also rearm them by spawning the corresponding caliber at logistic point (Interact with the red box, select the vehicle type and caliber). Carry the ammo created and interact with the vehicle to rearm. This only works if rearming is setting on entire magazine or amount based on caliber (not for entire vehicle setting).
 
@@ -68,11 +68,11 @@ When you select the option an hint will show all the keys required to move the o
 
 
 ## Hideout
-The hideouts are the place where the Oplitas organize their movement.
-They send reinforcement from here and can attack the closest city.
+The hideouts are a place where the Oplitas organize their movements.
+They send reinforcements from here and can attack the closest city.
 If you notice a lot of activity in an area, probably there is an hideout closeby.
-If you want to defeat the Oplitas you need to destroy all their hideouts.
-To destroy an hideout just place a satchel near the ammo box close to the flag and blow it off!
+If you want to defeat the Oplitas, you need to destroy all their hideouts.
+To destroy an hideout just place a satchel near the ammo box, it's close to the flag and blow it off!
 
 
 ## IED
@@ -82,7 +82,7 @@ You can also blow them off with high caliber and explosive satchels.
 
 
 ## Intel
-Intel can be retrieved in two ways:
+Intel can be retrieved in the following:
 - Searching dead bodies
 - Interrogate prisoner
 - Talking to civilians
@@ -102,7 +102,7 @@ Reputation can be ask to civilian. Bad actions cause bad effetcs.
 
 Helping the local population, fighting the Oplitas, disarming IED will rise your reputation; killing civilians, mutilate alive/dead civilian, firing near civilians for no reason, damaging/destroying buildings, losing vehicles, respawns will decrease your repution. At the beginning you have a very low reputation level, so civilians won't help you revealing important information about Oplitas, they will likely lie instead.
 
-Abort a side mission does not affect reputation.
+Aborting a side mission does not affect reputation.
 
 
 ## Orders
@@ -111,15 +111,15 @@ Any player can give orders to civilians. Open your self interaction menu and sel
 - GET DOWN
 - GO AWAY
 
-If you want to give an order just to one unit, interact with it (object interaction).
+If you want to give an order to just one unit, interact with it (object interaction).
 
 
 ## Traffic
-Civilian are travelling by car across cities. If your reputation is higher than normal, you can ask a lift to a location choosed on map. If you bump into enemies, don't worry, the civilian driver will do the best to hide you in the car.
+Civilians are travelling by vehicle across cities. If your reputation is higher than normal, you can ask for a lift to a location chosen on the map. If you bump into a Oplitas patrol, don't worry, the civilian driver will do their best to hide you in the car.
 
 
 ## Gear
-You can choose your gear at the red box inside the base.
+You can choose your gear at the red box inside the base. Located at the spawn point.
 
 
 ## Interaction
