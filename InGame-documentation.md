@@ -106,13 +106,14 @@ Aborting a side mission does not affect reputation.
 
 
 ## Orders
-Any player can give orders to civilians. Open your self interaction menu and select 'ORDERS'. Your options are:
+Any player can give orders to civilians. To do this, just open your self interaction menu and select 'ORDERS' or use one of the shortcuts. Shortcuts can changed under 'configure >> controls>> configure addons >> Hearts and Minds: Mission (drop down menu)'. Your options are:
 - STOP
 - GET DOWN
 - GO AWAY
 
 If you want to give an order to just one unit, interact with it (object interaction).
 
+You can also drop leaflets to ask all civilians in a circle of 200m to evacuate to a religious building (if not available a safe area) with a drone.
 
 ## Traffic
 Civilians are travelling by vehicle across cities. If your reputation is higher than normal, you can ask for a lift to a location chosen on the map. If you bump into a Oplitas patrol, don't worry, the civilian driver will do their best to hide you in the car.
