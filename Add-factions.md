@@ -4,7 +4,7 @@ You have two way to add new factions. First one need to know all class name of t
 
 ## First way
 - Get all class names of your faction.
-- Replace `_allclasse select` by the corresponding array of faction name  in [/core/def/mission.sqf#L483-L492](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L483-L492).
+- Replace `_allclasse select` by the corresponding array of faction name  in [/core/def/mission.sqf#L495-L504](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L495-L504).
 
 ## Second way
 - Launch your game with all factions mods you want to have in the H&M and launch the H&M mission.
