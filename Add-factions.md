@@ -13,6 +13,6 @@ You have two way to add new factions. First one need to know all class name of t
 - You have an array of 4 array: [author name, text entry for mission parameters, faction name array, corresponding number for each faction].
 	- text entry for mission parameters (second array): copy and paste it in [/core/def/param.hpp#L41](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/param.hpp#L41).
 	- corresponding number for each faction (fourth array): copy and paste it in [/core/def/param.hpp#L40](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/param.hpp#L40).
-	- faction name array (third array): copy and paste it in [/core/def/mission.sqf#L479](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L479).
+	- faction name array (third array): copy and paste it in [/core/def/mission.sqf#L491](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L491).
 
 Note: if you don't want some class name take a look here [/core/def/mission.sqf#L497-L523](https://github.com/Vdauphin/HeartsAndMinds/blob/master_stable/%3DBTC%3Dco%4030_Hearts_and_Minds.Altis/core/def/mission.sqf#L497-L523).
